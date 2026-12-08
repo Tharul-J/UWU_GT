@@ -1,0 +1,6 @@
+{
+  "name": "UWU GT",
+  "description": "A 60 FPS procedural 3D sunset arcade racing game built with Three.js and Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

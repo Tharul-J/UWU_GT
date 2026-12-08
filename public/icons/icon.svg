@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13192b" />
+      <stop offset="55%" stop-color="#0b0e16" />
+      <stop offset="100%" stop-color="#07090f" />
+    </linearGradient>
+    <linearGradient id="sunsetArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b1d" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="stripeOrange" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b1d" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="stripeCyan" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+
+  <!-- Subtle outer track ring -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#sunsetArc)" stroke-width="6" opacity="0.35" />
+
+  <!-- Diagonal racing stripes -->
+  <polygon points="108,356 218,140 258,140 148,356" fill="url(#stripeOrange)" />
+  <polygon points="164,356 274,140 296,140 186,356" fill="url(#stripeCyan)" />
+
+  <!-- Stylized GT wing silhouette -->
+  <path d="M126 242 L202 210 L328 210 L388 238 L374 252 L134 252 Z" fill="#f8fafc" opacity="0.95" />
+  <path d="M214 210 L246 184 L314 184 L344 210 Z" fill="#06b6d4" opacity="0.85" />
+
+  <!-- UWU GT Wordmark -->
+  <text
+    x="256"
+    y="322"
+    text-anchor="middle"
+    font-family="'Chakra Petch', 'Arial Black', sans-serif"
+    font-weight="800"
+    font-style="italic"
+    font-size="68"
+    letter-spacing="3"
+    fill="#ffffff"
+  >UWU GT</text>
+
+  <!-- Bottom telemetry bar -->
+  <rect x="156" y="346" width="200" height="8" rx="4" fill="url(#sunsetArc)" />
+</svg>
