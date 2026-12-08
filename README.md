@@ -11,7 +11,9 @@
   </p>
 </div>
 
-![UWU GT Sunset Circuit Hero](docs/images/uwu-gt-hero.jpg)
+
+<img width="1600" height="372" alt="cover" src="https://github.com/user-attachments/assets/85936e48-4f83-4f89-bbdd-5091b992bfa6" />
+
 
 ---
 
@@ -23,7 +25,7 @@
 
 ## Gameplay Showcase
 
-![UWU GT Race Chase Camera & Nitro Boost](docs/images/uwu-gt-race.jpg)
+
 
 ---
 
