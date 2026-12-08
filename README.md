@@ -98,9 +98,6 @@ npm run lint
 npm run build
 ```
 
-## Deployment
-
-Run `npm run build` and deploy the `dist/` directory to any static host such as **Vercel**, **Netlify**, **Render**, or **GitHub Pages**.
 
 ---
 
