@@ -15,7 +15,7 @@
 <img width="1600" height="372" alt="cover" src="https://github.com/user-attachments/assets/85936e48-4f83-4f89-bbdd-5091b992bfa6" />
 
 ---------------
-🎮  **Play - https://uwugt.netlify.app/**
+🎮  **Play - 
 
 ---
 
